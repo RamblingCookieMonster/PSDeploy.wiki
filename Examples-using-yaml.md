@@ -1,0 +1,1 @@
+This section will illustrate deployments via yaml files.  This was the original way to configure PSDeploy.  This still functions, but development is now focused on [*.PSDeploy.ps1 deployments](Examples using *.PSDeploy.ps1).

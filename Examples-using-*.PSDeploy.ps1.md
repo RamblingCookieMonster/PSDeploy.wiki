@@ -1,0 +1,1 @@
+This section will illustrate deployments via *.psdeploy.ps1 files.  These are more flexible than yaml deployments, given that you can include inline PowerShell code.

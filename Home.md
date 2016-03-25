@@ -5,6 +5,8 @@ A variety of content will be added here to avoid a cluttered readme.md. Stay tun
 The Basics
 
 * [[PSDeploy Configuration Files]]
+  * [[Examples using *.PSDeploy.ps1]]
+  * [[Examples using yaml]]
 
 Advanced
 

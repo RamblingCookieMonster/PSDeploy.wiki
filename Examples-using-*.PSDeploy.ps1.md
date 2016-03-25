@@ -88,7 +88,7 @@ Get-PSDeployment -Path C:\PSDeployFrom\Deployments\my.psdeploy.ps1 -DeploymentRo
     Select -Property *
 ```
 
-[![Get-PSDeployment Output](images/QuickStart.Get-PSD.png)](images/QuickStart.Get-PSD.png)
+[![Get-PSDeployment Output](images/QuickStart-Get-PSD.png)](images/QuickStart-Get-PSD.png)
 
 Looks good to me. Notice that the order takes into account the dependency (DependingOn) we listed.
 
@@ -112,7 +112,7 @@ Invoke-PSDeploy
 
 After:
 
-[![GCI Output](images/QuickStart.After.png)](images/QuickStart.After.png)
+[![GCI Output](images/QuickStart.AfterInvoke.png)](images/QuickStart.AfterInvoke.png)
 
 The module deployment 'mirror' removed the Remnant.ps1 file, and all the files we expect have been deployed!
 

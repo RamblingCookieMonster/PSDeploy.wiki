@@ -57,6 +57,7 @@ DeploymentOptions: One or more options to pass along to the DeploymentType scrip
 Tags:              One or more tags associated with this deployment
 Source:            One or more source items to deploy
 Targets:           One or more targets to deploy to
+Dependencies:      One or more DeploymentNames that this deployment depends on
 ```
 
 A *.PSDeploy.ps1 file will have one or more deployment blocks like this:
@@ -73,6 +74,7 @@ Deploy UniqueDeploymentName                         # Deployment name.
         WithOptions @{                              # Deployment options hash table to pass as parameters to DeploymentType script. Optional.
             Mirror = $True
         }
+        DependingOn SomeOtherDeployment             # Run this deployment only after SomeOtherDeployment has run
     }
 }
 ```
@@ -86,6 +88,7 @@ Get-Help FromSource -Full
 Get-Help To -Full
 Get-Help Tagged -Full
 Get-Help WithOptions -Full
+Get-Help DependingOn -Full
 ```
 
 Keep in mind that this is a PowerShell script. You can use the language to make your deployments more flexible.

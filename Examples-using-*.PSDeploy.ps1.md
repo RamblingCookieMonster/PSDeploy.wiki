@@ -1,5 +1,7 @@
 This section will illustrate a simple deployment via a *.psdeploy.ps1 file.  These are more flexible than yaml deployments, given that you can include inline PowerShell code.
 
+This might look convoluted, but most of the code is creating some test data for you to deploy. All you need to do in reality is set up a *.PSDeploy.ps1 file, and Invoke-PSDeploy.
+
 ### Stage Things
 
 Let's set up a few folders and files that we will use in our PSDeploy example:

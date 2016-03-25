@@ -42,7 +42,7 @@ UniqueDeploymentName:                   # Deployment name
   DeploymentType: Filesystem             # Among others, see Get-PSDeploymentType
   DeploymentOptions:                     # Deployment options to pass as parameters to DeploymentType script. Optional.
     Mirror: True                         # In this example, Filesystem DeploymentType can mirror folders
-
+```
 
 ### Deployment Configurations: *.PSDeploy.ps1
 

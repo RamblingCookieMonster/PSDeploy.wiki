@@ -21,8 +21,6 @@
     Get-Help Invoke-PSDeployment -full   # yaml based deployments (legacy)
 ```
 
-Browse the wiki and comment based help for more in depth information.
-
 ### PSDeploy Example
 
 All you need is a *.psdeploy.ps1 file that tell PSDeploy about your deployments. Here's a quick example.

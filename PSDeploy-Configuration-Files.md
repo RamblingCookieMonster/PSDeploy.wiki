@@ -1,54 +1,14 @@
 PSDeploy has several configuration files to work with:
 
-* Deployment configurations:
+* Deployment configurations: *.PSDeploy.ps1 script files
 
-  * Option 1: Deployment yaml files
-  * Option 2: *.PSDeploy.ps1 script files
+* DeploymentType configurations: What script runs what deployment type
 
-* DeploymentType configurations
+## Deployment Configurations: *.PSDeploy.ps1
 
-  * DeploymentType map (what script runs what deployment type)
+These are PowerShell scripts that tell PSDeploy what to deploy.
 
-### Deployment Configurations: Deployment yaml
-
-These are simple, static yaml files that tell PSDeploy what to deploy.
-
-We use the following attributes:
-
-```
-DeploymentName:    Name for a particular deployment.  Must be unique.
-DeploymentAuthor:  Optional author for the deployment
-DeploymentType:    The type of deployment.  Tells PSDeploy how to deploy (FileSystem, ARM, etc.)
-DeploymentOptions: One or more options to pass along to the DeploymentType script
-Tags:              One or more tags associated with this deployment
-Source:            One or more source items to deploy
-Targets:           One or more targets to deploy to
-```
-
-A Deployment yaml file will have one or more deployment blocks like this:
-
-```yaml
-UniqueDeploymentName:                   # Deployment name
-  Author: 'OptionalAuthorName'          # Author name. Optional
-  Source:                               # One or more sources to deploy. These are specific to your DeploymentType
-    - 'RelativeSourceFolder'
-    - 'Subfolder\RelativeSource.File'
-    - '\\Absolute\Source$\FolderOrFile'
-  Destination:                          # One or more destinations to target for deployment. These are specific to a DeploymentType
-    - '\\Some\Target$\Folder'
-    - '\\Another\Target$\Folder'
-  Tags:                                  # One or more tags for this deployment. Optional
-    - 'Prod'
-  DeploymentType: Filesystem             # Among others, see Get-PSDeploymentType
-  DeploymentOptions:                     # Deployment options to pass as parameters to DeploymentType script. Optional.
-    Mirror: True                         # In this example, Filesystem DeploymentType can mirror folders
-```
-
-### Deployment Configurations: *.PSDeploy.ps1
-
-These are dynamic PowerShell scripts that tell PSDeploy what to deploy.
-
-We use the same attributes:
+They build up the following details on a deployment:
 
 ```
 DeploymentName:    Name for a particular deployment.  Must be unique.
@@ -79,7 +39,7 @@ Deploy UniqueDeploymentName                         # Deployment name.
 }
 ```
 
-These are each PowerShell functions (only useful in a PSDeploy.ps1 file), so you can run get help to find out more information:
+These are each PowerShell functions (only useful in a PSDeploy.ps1 file), so you can run Get-Help to find out more information:
 
 ```powershell
 Get-Help Deploy -Full
@@ -93,7 +53,7 @@ Get-Help DependingOn -Full
 
 Keep in mind that this is a PowerShell script. You can use the language to make your deployments more flexible.
 
-### DeploymentType map: PSDeploy.yml
+## DeploymentType map: PSDeploy.yml
 
 This is a file that tells PSDeploy what script to use for each DeploymentType. By default, it sits in your PSDeploy module folder.
 

@@ -37,7 +37,7 @@ param(
     #... other params
 )
 
-# Further down, I could remove deployment From PSBoundParameters, and splat that as needed.
+# Further down, I could remove deployment From PSBoundParameters, and splat PSBoundParameters as needed.
 # $Deployment would still be available, just not listed in bound params.
 $PSBoundParameters.Remove('Deployment')
 ```

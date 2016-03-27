@@ -1,6 +1,6 @@
 The Basics
 
-* [[Quick Start: Installation and Example]]
+* [[Quick Start - Installation and Example]]
 * [[PSDeploy Configuration Files]]
 * [[PSDeploy Examples]]
 

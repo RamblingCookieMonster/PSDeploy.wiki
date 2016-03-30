@@ -29,7 +29,7 @@ Now that PSDeploy knows the name of your DeploymentType, and the path to a scrip
 
 Continuing with the SCP example, I would create \\Path\To\PSDeploy\PSDeployScripts\SCP.ps1
 
-Here's how I use the Deployment parameter:
+Here's how you might use the Deployment parameter:
 
 ```powershell
 param(

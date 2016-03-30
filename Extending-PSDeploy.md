@@ -25,6 +25,7 @@ Now that PSDeploy knows the name of your DeploymentType, and the path to a scrip
 
 * Create the associated script in PSDeploy\PSDeployScripts
   * Include a 'Deployment' parameter.
+  * Include other parameters as needed. Users can hit these parameters using WithOptions, which splats valid parameters against your deployment script
 
 Continuing with the SCP example, I would create \\Path\To\PSDeploy\PSDeployScripts\SCP.ps1
 
@@ -37,15 +38,22 @@ param(
     #... other params
 )
 
-# Further down, I could remove deployment From PSBoundParameters, and splat PSBoundParameters as needed.
+foreach($Deploy in $Deployment)
+{
+    Do-SomethingWith $Deploy.DeploymentName
+    Do-SomethingElseWith $Deploy.Source
+    foreach($Target in $Deploy.Targets)
+    {
+        Deliver-SomethingTo $Target -From $Deploy.Source
+    }
+}
+```
+
+If you need to pass through your parameters to another function, you can simply remove the Deployment key from PSBoundParameters and splat as needed:
+
+```
 # $Deployment would still be available, just not listed in bound params.
 $PSBoundParameters.Remove('Deployment')
 ```
 
-See [\\\\Path\To\PSDeploy\PSDeployScripts\Filesystem.ps1](https://github.com/RamblingCookieMonster/PSDeploy/blob/master/PSDeploy/PSDeployScripts/FileSystem.ps1) for an example
-
-## Optional: Update the yml schema as needed
-
-Get-PSDeployment processes the yaml into a number of 'Deployment' objects.
-
-If you need other data included, you can extend the YML and reference the 'Raw' property on the deployment objects: this contains the raw converted YAML. Ideally, you can use the Options node, rather than arbitrarily modifying the schema.
+See [PSDeployScripts](https://github.com/RamblingCookieMonster/PSDeploy/blob/master/PSDeploy/PSDeployScripts) for several examples

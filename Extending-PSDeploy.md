@@ -57,3 +57,28 @@ $PSBoundParameters.Remove('Deployment')
 ```
 
 See [PSDeployScripts](https://github.com/RamblingCookieMonster/PSDeploy/blob/master/PSDeploy/PSDeployScripts) for several examples
+
+## Viewing the Environment State in a DeploymentScript
+
+You can absolutely write your own debug or verbose output to handle this, but if you want a quick and dirty view into the environment of a DeploymentScript, you can invoke a deployment using the noop DeploymentType.  This simply spits back the deployments, bound parameters, session variables, and environment variables seen within the deployment script.
+
+Here's a quick example:
+
+```powershell
+Deploy SomeDeploymentName {
+    By noop {
+        if($Explorer = Get-Item C:\Windows\explorer.exe)
+        {
+            FromSource MyModule
+            To C:\PSDeployTo
+            WithOptions @{
+                Mirror = $True
+                Environment = $Environment
+                StringParameter = $Explorer
+            }
+        }
+    }
+}
+```
+
+.....

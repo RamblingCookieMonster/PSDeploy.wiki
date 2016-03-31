@@ -83,17 +83,17 @@ Deploy SomeDeploymentName {
 
 Let's invoke this and explore:
 
-[![noop](/images/noop1.png)](/images/noop1.png)
+[![noop](images/noop1.png)](images/noop1.png)
 
 You'll notice some warnings.  When using WithOptions, PSDeploy attempts to [splat](https://ramblingcookiemonster.wordpress.com/2014/12/01/powershell-splatting-build-parameters-dynamically/) the provided hash table against the deployment script, leaving out keys that aren't actually parameters.  Of the three WithOptions we provided, only StringParameter is a parameter that our DeploymentScript Noop.ps1 accepts, so we see warnings for the two others.  These are still accessible in the deployment script through the Deployment's DeploymentOptions:
 
-[![noop](/images/noop2.png)](/images/noop2.png)
+[![noop](images/noop2.png)](images/noop2.png)
 
 Another interesting thing to note is that you have access to any variables in the PowerShell session.  We defined $Environment outside of PSDeploy, used it in our PSDeploy.ps1, and the value is used by the deployment script without issue.  Take care with this, but keep in mind it will generally work.
 
 Feel free to explore the rest of the output from the noop deployment:
 
-[![noop](/images/noop3.png)](/images/noop3.png)
+[![noop](images/noop3.png)](images/noop3.png)
 
 ## Testing
 

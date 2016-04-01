@@ -4,6 +4,7 @@ The Basics
 * [[PSDeploy Configuration Files]]
 * [[PSDeploy Examples]]
   * [[Example Filesystem Deployment]]
+  * [[Example FilesystemRemote Deployment]]
 
 Advanced
 

@@ -29,4 +29,4 @@ Here are the source files:
 
 We run `Invoke-PSDeploy` from C:\PSDeployFrom, and deployments run as expected:
 
-[![Source](images/DirFrom.png)](images/DirTo.png)
+[![Source](images/DirTo.png)](images/DirTo.png)

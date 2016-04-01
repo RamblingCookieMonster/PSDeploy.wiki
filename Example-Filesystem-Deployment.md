@@ -25,4 +25,8 @@ Deploy ExampleDeployment {
 
 Here are the source files:
 
+[![Source](images/DirFrom.png)](images/DirFrom.png)
+
 We run `Invoke-PSDeploy` from C:\PSDeployFrom, and deployments run as expected:
+
+[![Source](images/DirFrom.png)](images/DirTo.png)

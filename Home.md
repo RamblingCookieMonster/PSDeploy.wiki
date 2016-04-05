@@ -10,12 +10,12 @@ Examples and Illustrations
   * [[Example FilesystemRemote Deployment]]
   * [[Example Task 'Deployment']]
 
-* PSDeploy Features
-  * [Tags](Feature. Tags)
-  * [Dependencies](Feature. Dependencies)
-  * [Setup scripts](Feature. Setup scripts)
-  * [Teardown scripts](Feature. Teardown scripts)
-  * [Tasks](Feature. Tasks)
+* How do I...
+  * [Use tags](Feature. Tags)
+  * [Create dependencies](Feature. Dependencies)
+  * [Call setup scripts](Feature. Setup scripts)
+  * [Call teardown scripts](Feature. Teardown scripts)
+  * [Run tasks](Feature. Tasks)
 
 Advanced
 

@@ -1,0 +1,1 @@
+Tags allow you to deploy (or get) only specifically tagged deployments.  Perhaps you only want to deploy items tagged 'Prod' or 'Dev', or 'Azure' or 'AzureStack'.

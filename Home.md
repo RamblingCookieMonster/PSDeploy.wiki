@@ -2,6 +2,9 @@ The Basics
 
 * [[Quick Start. Installation and Example]]
 * [[PSDeploy Configuration Files]]
+
+Examples and Illustrations
+
 * [[PSDeploy Examples]]
   * [[Example Filesystem Deployment]]
   * [[Example FilesystemRemote Deployment]]

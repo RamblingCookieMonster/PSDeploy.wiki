@@ -1,0 +1,1 @@
+Task DeploymentTypes allow you to specify an arbitrary PowerShell script (a task) as a deployment.  This can help in cases where you want a deployment to depend on some PowerShell running beforehand.

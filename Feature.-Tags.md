@@ -32,14 +32,14 @@ Here's what you get without filtering tags:
 Get-PSDeployment -Path C:\PSDeployFrom\my.psdeploy.ps1
 ```
 
-[All](images/feature.tag.all.png)
+![[All](images/feature.tag.all.png)](images/feature.tag.all.png)
 
 Maybe we only want to look at Dev deployments:
 
 ```powershell
 Get-PSDeployment -Path C:\PSDeployFrom\my.psdeploy.ps1 -Tags Dev
 ```
-[Dev](images/feature.tag.dev.png)
+![[Dev](images/feature.tag.dev.png)](images/feature.tag.dev.png)
 
 Finally, we can filter out deployments using this tag:
 

@@ -5,6 +5,7 @@ The Basics
 * [[PSDeploy Examples]]
   * [[Example Filesystem Deployment]]
   * [[Example FilesystemRemote Deployment]]
+  * [[Example Task 'Deployment']]
 * PSDeploy Features
   * Tags
   * Dependencies

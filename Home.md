@@ -7,11 +7,11 @@ The Basics
   * [[Example FilesystemRemote Deployment]]
   * [[Example Task 'Deployment']]
 * PSDeploy Features
-  * Tags
-  * Dependencies
-  * Setup scripts
-  * Teardown scripts
-  * Tasks
+  * [Tags](Feature. Tags)
+  * [Dependencies](Feature. Dependencies)
+  * [Setup scripts](Feature. Setup scripts)
+  * [Teardown scripts](Feature. Teardown scripts)
+  * [Tasks](Feature. Tasks)
 
 Advanced
 

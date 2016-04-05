@@ -5,6 +5,11 @@ The Basics
 * [[PSDeploy Examples]]
   * [[Example Filesystem Deployment]]
   * [[Example FilesystemRemote Deployment]]
+* [[PSDeploy Features]]
+  * Tags
+  * Dependencies
+  * Setup scripts
+  * Teardown scripts
 
 Advanced
 

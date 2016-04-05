@@ -11,6 +11,7 @@ The Basics
   * Dependencies
   * Setup scripts
   * Teardown scripts
+  * Tasks
 
 Advanced
 

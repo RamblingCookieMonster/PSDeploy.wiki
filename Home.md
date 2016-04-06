@@ -13,8 +13,7 @@ Examples and Illustrations
 * How do I...
   * [Use tags](Feature. Tags)
   * [Create dependencies](Feature. Dependencies)
-  * [Call setup scripts](Feature. Setup scripts)
-  * [Call teardown scripts](Feature. Teardown scripts)
+  * [Call setup or teardown scripts](Feature. Setup and Teardown Scripts)
   * [Run tasks](Feature. Tasks)
 
 Advanced

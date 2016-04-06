@@ -14,7 +14,6 @@ Examples and Illustrations
   * [Use tags](Feature. Tags)
   * [Create dependencies](Feature. Dependencies)
   * [Call setup or teardown scripts](Feature. Setup and Teardown Scripts)
-  * [Run tasks](Feature. Tasks)
 
 Advanced
 

@@ -5,8 +5,9 @@ The Basics
 
 Examples and Illustrations
 
-* [[DeploymentType Examples]]
+* DeploymentType Examples
   * [[Example Filesystem Deployment]]
+    * [[Example Filesystem Deployment Follow Along]]
   * [[Example FilesystemRemote Deployment]]
   * [[Example Task 'Deployment']]
 

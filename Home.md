@@ -1,4 +1,4 @@
-# The Basics
+# PSDeploy Basics
 
 * [[Quick Start. Installation and Example]]
 * [[PSDeploy Configuration Files]]
